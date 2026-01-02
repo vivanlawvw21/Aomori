@@ -1,0 +1,2 @@
+# Aomori
+Aomori Winter Journey
